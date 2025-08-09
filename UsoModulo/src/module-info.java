@@ -1,0 +1,9 @@
+/**
+ * 
+ */
+/**
+ * 
+ */
+module usoModulo {
+	requires EjemploModulos;
+}
